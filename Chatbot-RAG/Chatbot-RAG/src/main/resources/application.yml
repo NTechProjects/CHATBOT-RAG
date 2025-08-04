@@ -1,7 +1,7 @@
 spring:
   ai:
     openai:
-      api-key: ${OPENAI_API_KEY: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}
+      api-key: 
       chat:
         options:
           model: gpt-4o-mini
