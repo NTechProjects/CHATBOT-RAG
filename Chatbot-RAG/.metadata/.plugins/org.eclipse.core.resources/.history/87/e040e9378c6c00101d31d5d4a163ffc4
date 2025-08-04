@@ -1,0 +1,45 @@
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY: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}
+      chat:
+        options:
+          model: gpt-4o-mini
+          temperature: 0.7
+      embedding:
+        options:
+          model: text-embedding-3-small
+
+# Application specific settings
+app:
+  rag:
+    chunk-size: 1000
+    chunk-overlap: 100
+    top-k: 5
+    similarity-threshold: 0.3
+
+# Server configuration
+server:
+  port: 8080
+
+# Logging configuration
+logging:
+  level:
+    com.example.ragchatbot: DEBUG
+    org.springframework.ai: DEBUG
+
+# OpenAPI / Swagger Configuration
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+    tags-sorter: alpha
+  info:
+    title: RAG Chatbot API
+    description: A Retrieval-Augmented Generation (RAG) chatbot API for uploading PDF documents and chatting with AI
+    version: 1.0.0
+    contact:
+      name: RAG Chatbot Team
+      email: support@ragchatbot.com 
